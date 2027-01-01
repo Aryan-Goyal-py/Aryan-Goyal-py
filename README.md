@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Aryan Goyal 👋
 
-<!--
-**Aryan-Goyal-py/Aryan-Goyal-py** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering Student | Programmer | Problem Solver
 
-Here are some ideas to get you started:
+I'm an engineering student interested in software development, problem-solving and building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Languages:** C, C++, Python
+- **Data Analysis:** Pandas, NumPy, Matplotlib
+- **Tools:** Git, GitHub, VS Code
+- **Core Interests:** Data Structures & Algorithms, Problem Solving, Python Development
+
+### 🚀 Projects
+
+**Personal Finance Tracker**
+- Python-based application to track income and expenses.
+- Uses Pandas for transaction analysis.
+- Uses Matplotlib for financial data visualization.
+
+[View Project](https://github.com/Aryan-Goyal-py/personal_finance_tracker)
+
+### 📚 Currently Learning
+
+- Python and Data Analysis
+- Data Structures & Algorithms
+- Software Development
+
+### 🔗 Connect With Me
+
+- GitHub: [@Aryan-Goyal-py](https://github.com/Aryan-Goyal-py)
